@@ -75,7 +75,7 @@ const About = () => {
     >
       <div className="px-4 pb-8 pt-24 text-center md:pt-32">
         <p className="font-general text-[10px] uppercase tracking-[0.36em] text-black/50 md:text-xs">
-          Welcome to Zentry
+          Welcome to Nexus
         </p>
         <AnimatedTitle
           title="DISC<b>O</b>VER THE WORLD'S LARGEST SHARED <b>A</b>DVENTURE"
@@ -95,7 +95,7 @@ const About = () => {
           <img
             ref={imageRef}
             src="/img/about.webp"
-            alt="A Zentry hero overlooking a vast, luminous game world"
+            alt="A Nexus hero overlooking a vast, luminous game world"
             className="h-full w-full object-cover will-change-transform"
           />
           <div className="pointer-events-none absolute inset-0 z-[5] bg-gradient-to-t from-black/70 via-transparent to-black/10" />
@@ -121,7 +121,7 @@ const About = () => {
                 The Game of Games begins—your life, now an epic MMORPG
               </p>
               <p className="font-circular mx-auto mt-3 max-w-xl text-sm leading-relaxed text-[#DFDFF0]/65 md:text-base">
-                Zentry unites every player from countless digital worlds and
+                Nexus unites every player from countless digital worlds and
                 physical platforms into one shared play economy—a single,
                 persistent adventure where what you earn, build and become
                 actually matters.

@@ -106,7 +106,7 @@ const Features = () => {
             Metagame Layer
           </h2>
           <p className="font-circular max-w-md text-sm leading-relaxed text-[#DFDFF0]/55 md:text-base">
-            Every match, quest and guild feeds one persistent world. Zentry turns
+            Every match, quest and guild feeds one persistent world. Nexus turns
             play into a living economy—where your progress travels with you,
             across every game and every platform.
           </p>

@@ -1,59 +1,71 @@
-# Zentry Gaming Web
+<div align="center">
+  <img src="my-app/public/img/nexus-logo.png" alt="NEXUS character mascot logo" width="96" />
+  <h1>NEXUS</h1>
+  <p><em>Awwwards-inspired interactive gaming showcase &amp; Full HD Game Discovery Hub.</em></p>
 
-**Interactive Awwwards-inspired gaming portfolio & Full HD Game Discovery Hub.**
+  [![Live Demo](https://img.shields.io/badge/Live_Demo-nexus--game--vault.vercel.app-EDFF66?style=for-the-badge&logo=vercel&logoColor=black)](https://nexus-game-vault.vercel.app)
+  [![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+  [![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
+  [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
-A cinematic, GSAP-driven gaming landing page layered with a real Full HD game discovery vault, a centered Game Dossier theater modal, and a persistent personal watchlist. Built with React, Vite, Tailwind CSS, GSAP ScrollTrigger, and the RAWG Video Games Database API.
+  [![GSAP](https://img.shields.io/badge/GSAP-ScrollTrigger-88CE02?style=for-the-badge&logo=greensock&logoColor=black)](https://gsap.com/)
+  [![RAWG API](https://img.shields.io/badge/RAWG_API-Game_Database-DB2B2B?style=for-the-badge)](https://rawg.io/)
+  [![IGDB API](https://img.shields.io/badge/IGDB_API-Serverless_Proxy-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://www.igdb.com/)
+  [![Vercel](https://img.shields.io/badge/Vercel-Deployed-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
 
-`React` · `Vite` · `Tailwind CSS` · `GSAP (ScrollTrigger)` · `RAWG API`
+  <br />
+
+  [**Launch Live Demo →**](https://nexus-game-vault.vercel.app)
+</div>
 
 ---
 
-## Live Screenshots
+## Visual Showcase
 
-### Hero — REDEFINE / GAMING
+### Hero — NEXUS Navbar & Cinematic Landing
 
-![Zentry Gaming Web hero section with navbar and REDEFINE / GAMING typography](docs/screenshots/hero.png)
+![NEXUS hero section with the character mascot logo in the navbar and REDEFINE headline](docs/screenshots/hero.png)
 
-### Game Vault — Full HD RAWG Discovery Grid
+*The NEXUS landing experience with the character mascot logo, custom typography, hero trailer switcher, and Cinema Mode.*
 
-![Game Vault full HD 16:9 game grid with search, genre pills, sorting and pagination](docs/screenshots/game-vault.png)
+### Game Vault — Full HD Discovery Grid
 
-### Game Dossier — Centered Theater Modal with Screenshot Gallery
+![NEXUS Game Vault showing RAWG cards, genre filters, search, sorting, and HD artwork](docs/screenshots/game-vault.png)
 
-![Centered Game Dossier modal with Full HD screenshots, arrow gallery, Metacritic score and metadata](docs/screenshots/game-modal.png)
+*RAWG-powered Full HD 16:9 game grid with debounced search, genre pills, sorting, and pagination.*
 
-### Personal Watchlist — Vault Slide-Over Drawer
+### Game Dossier — Centered Theater Modal
 
-![Vault watchlist slide-over drawer showing saved games persisted in localStorage](docs/screenshots/vault-drawer.png)
+![NEXUS Game Dossier modal showing the HD screenshot gallery with previous and next arrow controls](docs/screenshots/game-modal.png)
+
+*The centered Game Dossier modal with screenshot gallery navigation, Metacritic score, and game metadata.*
+
+### NEXUS Vault — Personal Watchlist Drawer
+
+![NEXUS Vault slide-over drawer showing three saved games persisted in localStorage](docs/screenshots/vault-drawer.png)
+
+*The persistent NEXUS Vault slide-over drawer for saving and managing favourite titles.*
 
 ---
 
 ## Key Features
 
-- **Cinematic Hero & Motion System** — Trapezoid scroll-morph hero, animated **Cinema Mode** video playback, and custom cursor interactions powered by GSAP.
-- **Full Zentry Landing Experience** — Pin-expanding About section, Features Bento grid, Story, RealmGallery, and Contact sections with the original Zentry typography and Navbar.
-- **Game Vault (`#vault`)** — Powered by the **RAWG Video Games Database API**:
-  - 900K+ game catalog with crisp Full HD 16:9 artwork
-  - Debounced search, genre filter pills, four sort modes, and "Load More" pagination
-  - 15-minute `sessionStorage` cache to keep repeat browsing instant
-- **Centered Game Dossier Modal** — Immersive theater-style detail view with:
-  - Full HD screenshot gallery with sleek `‹` / `›` arrow buttons and keyboard (`←` / `→`) navigation
-  - Metacritic score, rating, release date, publishers, genres, platforms, and description
-  - Save / remove from watchlist in one click
-- **Personal Watchlist (`VaultDrawer`)** — Slide-over drawer that persists saved games in `localStorage` across reloads.
-- **Bonus: IGDB Upcoming Hype Feed** — Optional top-rated and upcoming hyped game feeds served through a secure `/api/igdb` serverless proxy; API credentials stay on the server and never reach the client bundle.
+- **Cinematic Motion & UI** — GSAP ScrollTrigger transitions, trapezoid hero morph, custom cursor, Cinema Mode trailer playback, and a Bento feature layout.
+- **Game Vault (`#vault`)** — Powered by the RAWG API with Full HD 16:9 artwork, debounced search, genre filters, sorting, pagination, and 15-minute `sessionStorage` caching.
+- **IGDB Top-Rated & Upcoming Feed** — Served through a Vercel serverless proxy (`/api/igdb`) that keeps Twitch/IGDB credentials completely server-side.
+- **Game Dossier Modal** — Centered theater modal with an HD screenshot gallery, arrow/keyboard navigation, Metacritic score, release date, publishers, platforms, and synopsis.
+- **NEXUS Vault (Personal Watchlist)** — Persistent slide-over drawer backed by `localStorage` for saving and managing favourite titles.
 
 ---
 
-## Tech Stack
+## Tech Stack & Architecture
 
-| Layer | Tools |
+| Layer | Stack |
 | --- | --- |
-| UI | React, Tailwind CSS, React Icons |
-| Build & Lint | Vite, Oxlint |
-| Motion | GSAP + ScrollTrigger |
-| Data | RAWG Video Games Database API, optional IGDB proxy (Twitch OAuth) |
-| Storage | `sessionStorage` (15-min API cache), `localStorage` (watchlist) |
+| **Frontend** | React, Vite, React Icons, Oxlint |
+| **Motion & Styling** | Tailwind CSS, GSAP + ScrollTrigger, custom display typography, responsive Bento layout |
+| **APIs & Serverless Proxy** | RAWG API (client discovery feed), IGDB API via `/api/igdb` serverless function (Twitch OAuth kept server-side) |
+| **Hosting & CI** | Vercel Production + Preview deployments with PR checks, `sessionStorage` 15-min API cache, `localStorage` watchlist |
 
 ---
 
@@ -62,34 +74,43 @@ A cinematic, GSAP-driven gaming landing page layered with a real Full HD game di
 ```text
 .
 ├── docs/
-│   └── screenshots/          # Real 1440×900 captures shown above
+│   └── screenshots/              # Live 1440x900 captures (hero, vault, modal, drawer)
 ├── my-app/
 │   ├── api/
-│   │   └── igdb.js           # Serverless IGDB proxy (optional feed)
+│   │   └── igdb.js               # Vercel serverless IGDB proxy (/api/igdb)
+│   ├── public/
+│   │   └── img/
+│   │       └── nexus-logo.png    # NEXUS character mascot logo
 │   ├── src/
-│   │   ├── components/       # Hero, Navbar, GameVault, GameDetailModal, VaultDrawer…
-│   │   ├── hooks/            # useVault persistence
-│   │   ├── services/         # rawgApi, igdbApi
+│   │   ├── components/           # Hero, Navbar, GameVault, GameDetailModal, VaultDrawer...
+│   │   ├── hooks/                # useVault (localStorage watchlist)
+│   │   ├── services/             # rawgApi.js, igdbApi.js
 │   │   └── utils/
-│   ├── .env.example
+│   ├── .env.example              # Placeholder environment variables
+│   ├── package.json
 │   └── vite.config.js
 └── README.md
 ```
 
 ---
 
-## Local Setup
+## Local Development Setup
 
 ```bash
-cd my-app
+git clone https://github.com/codewithvishuuu/zentry-loot-radar.git
+cd zentry-loot-radar/my-app
 npm install
 cp .env.example .env
 ```
 
-Open `.env` and add your RAWG API key (free at [rawg.io/apidocs](https://rawg.io/apidocs)):
+> **Windows PowerShell:** use `Copy-Item .env.example .env` instead of `cp`.
+
+Open `.env` and add your own API keys (placeholders only):
 
 ```env
 VITE_RAWG_API_KEY=your_rawg_api_key_here
+IGDB_CLIENT_ID=your_igdb_client_id_here
+IGDB_CLIENT_SECRET=your_igdb_client_secret_here
 ```
 
 Then start the dev server:
@@ -100,21 +121,6 @@ npm run dev
 
 Open **http://localhost:5173/** and scroll to `#vault`.
 
-> **Windows PowerShell:** use `Copy-Item .env.example .env` instead of `cp`.
-
-### Optional — Enable IGDB Top Rated / Upcoming feeds
-
-Add your Twitch application credentials to `my-app/.env`:
-
-```env
-IGDB_CLIENT_ID=your_igdb_client_id_here
-IGDB_CLIENT_SECRET=your_igdb_client_secret_here
-```
-
-These are read only by the server-side `/api/igdb` proxy (Vite dev middleware + Vercel serverless function) and are never bundled into the client.
-
-### Scripts
-
 | Command | Description |
 | --- | --- |
 | `npm run dev` | Start the Vite dev server |
@@ -124,19 +130,13 @@ These are read only by the server-side `/api/igdb` proxy (Vite dev middleware + 
 
 ---
 
-## Security Notes
+## Security & Attribution
 
 - `.env` is git-ignored and never committed; `.env.example` contains placeholders only.
-- API keys are never printed, logged, or shipped in the production bundle.
-- `VITE_RAWG_API_KEY` is read by the client for direct RAWG requests; IGDB credentials remain server-side only.
+- IGDB credentials (`IGDB_CLIENT_ID`, `IGDB_CLIENT_SECRET`) are read only by the `/api/igdb` server-side proxy and remain server-side on Vercel — they are never bundled into the client.
+- `VITE_RAWG_API_KEY` is used by the client for direct RAWG requests; configure your RAWG key restrictions in the RAWG dashboard for production use.
 
----
-
-## Attribution
-
-Game data and artwork powered by RAWG (https://rawg.io/).
-
-Top-rated / upcoming feeds powered by IGDB (https://www.igdb.com/).
+Game data and artwork powered by [RAWG](https://rawg.io/). Top-rated and upcoming feeds powered by [IGDB](https://www.igdb.com/).
 
 ---
 
@@ -145,3 +145,4 @@ Top-rated / upcoming feeds powered by IGDB (https://www.igdb.com/).
 **Vishal Kumar**
 
 - GitHub: [@codewithvishuuu](https://github.com/codewithvishuuu)
+- Live Demo: [nexus-game-vault.vercel.app](https://nexus-game-vault.vercel.app)

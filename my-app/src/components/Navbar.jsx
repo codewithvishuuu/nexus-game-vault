@@ -167,14 +167,14 @@ const Navbar = () => {
         className="mx-auto flex max-w-[1440px] items-center justify-between gap-2 rounded-lg border border-transparent px-3 py-2 sm:px-4"
       >
         <div className="flex items-center gap-3 sm:gap-4">
-          <a href="#hero" className="flex items-center gap-2" aria-label="Zentry home">
+          <a href="#hero" className="flex items-center gap-2" aria-label="Nexus home">
             <img
-              src="/img/logo.png"
-              alt=""
-              className="h-8 w-8 rounded-md object-cover sm:h-9 sm:w-9"
+              src="/img/nexus-logo.png"
+              alt="NEXUS"
+              className="h-9 w-9 shrink-0 object-contain"
             />
             <span className="font-zentry hidden text-base tracking-wide text-white sm:inline sm:text-lg">
-              ZENTRY
+              NEXUS
             </span>
           </a>
 

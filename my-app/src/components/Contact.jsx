@@ -31,7 +31,7 @@ const Contact = () => {
 
         <div className="relative z-10 mx-auto flex max-w-3xl flex-col items-center text-center">
           <p className="font-general text-[10px] uppercase tracking-[0.4em] text-[#DFDFF0]/55 md:text-xs">
-            Join Zentry
+            Join Nexus
           </p>
           <AnimatedTitle
             title="LET'S BUILD THE NEW ERA OF GAMING T<b>O</b>GETHER"

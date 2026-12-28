@@ -206,7 +206,7 @@ const Hero = () => {
       >
         <div ref={heroCopyRef} className="max-w-xl">
           <p className="font-general text-[10px] uppercase tracking-[0.34em] text-[#DFDFF0]/70 md:text-xs">
-            Zentry · The Metagame Layer
+            Nexus · The Metagame Layer
           </p>
           <h1 className="font-zentry mt-3 text-[clamp(3.75rem,13vw,9rem)] leading-[0.8] text-white">
             REDEFINE

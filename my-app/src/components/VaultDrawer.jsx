@@ -24,7 +24,7 @@ const VaultDrawer = ({ open, onClose }) => {
       <div className="flex shrink-0 items-start justify-between gap-4 border-b border-white/10 p-5 md:p-6">
         <div>
           <p className="font-general text-[9px] uppercase tracking-[0.3em] text-white/40">
-            ZENTRY VAULT // LOCAL STORAGE
+            NEXUS VAULT // LOCAL STORAGE
           </p>
           <h2 id="vault-drawer-title" className="font-zentry mt-2 text-3xl leading-none text-white">
             SAVED GAMES

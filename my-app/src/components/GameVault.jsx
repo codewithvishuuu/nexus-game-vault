@@ -1550,7 +1550,7 @@ const GameVault = () => {
                 <p className="font-general text-[9px] uppercase tracking-[0.24em] text-white/35">
                   {status === 'ready' && totalCount > 0
                     ? `SHOWING ${visibleGames.length} OF ${totalCount.toLocaleString()} GAMES`
-                    : 'ZENTRY GAME VAULT // HD ARCHIVE'}
+                    : 'NEXUS GAME VAULT // HD ARCHIVE'}
                 </p>
                 <a
                   href="https://rawg.io/"

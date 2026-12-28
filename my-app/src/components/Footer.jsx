@@ -176,7 +176,7 @@ const Footer = () => {
                       required
                       value={email}
                       onChange={(event) => setEmail(event.target.value)}
-                      placeholder="player@zentry.gg"
+                      placeholder="player@nexus.gg"
                       className="font-general min-w-0 flex-1 bg-transparent px-4 py-2.5 text-xs tracking-[0.1em] text-white placeholder:text-white/35 focus:outline-none"
                     />
                     <button
@@ -203,13 +203,13 @@ const Footer = () => {
       <div className="border-b border-white/10 px-4 py-16 md:px-8 md:py-20">
         <div className="mx-auto grid max-w-[1440px] gap-12 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
           <div>
-            <a href="#hero" className="flex w-fit items-center gap-3" aria-label="Zentry home">
+            <a href="#hero" className="flex w-fit items-center gap-3" aria-label="Nexus home">
               <img
-                src="/img/logo.png"
-                alt=""
-                className="h-10 w-10 rounded-lg object-cover"
+                src="/img/nexus-logo.png"
+                alt="NEXUS"
+                className="h-10 w-10 shrink-0 object-contain"
               />
-              <span className="font-zentry text-xl tracking-wide text-white">ZENTRY</span>
+              <span className="font-zentry text-xl tracking-wide text-white">NEXUS</span>
             </a>
             <p className="font-circular mt-5 max-w-xs text-sm leading-relaxed text-[#DFDFF0]/50">
               The metagame layer for a generation that plays across worlds. One
@@ -246,19 +246,19 @@ const Footer = () => {
 
       <div className="relative overflow-hidden px-2 pt-12 md:pt-16">
         <p className="font-general text-center text-[9px] uppercase tracking-[0.35em] text-white/25">
-          Zentry — Season 01 // The metagame never sleeps
+          Nexus - Season 01 // The metagame never sleeps
         </p>
         <div
           ref={watermarkRef}
           className="font-zentry select-none whitespace-nowrap text-center text-[clamp(5.5rem,24vw,24rem)] leading-[0.72] text-[#5542FF] transition-colors duration-500 hover:text-[#EDFF66]"
         >
-          ZENTRY
+          NEXUS
         </div>
       </div>
 
       <div className="relative border-t border-white/10 px-4 py-5 md:px-8">
         <div className="font-general mx-auto flex max-w-[1440px] flex-col items-center justify-between gap-3 text-[9px] uppercase tracking-[0.18em] text-[#DFDFF0]/35 md:flex-row md:text-[10px]">
-          <p>© Zentry 2026. All rights reserved</p>
+          <p>© Nexus 2026. All rights reserved</p>
           <p className="hidden md:block">Built for the play economy // Build 1.0.4</p>
           <a href="#" className="transition-colors hover:text-[#EDFF66]">
             Privacy Policy

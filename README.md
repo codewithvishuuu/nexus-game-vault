@@ -22,29 +22,29 @@
 
 ## Visual Showcase
 
-### Hero — NEXUS Navbar & Cinematic Landing
+### Hero — NEXUS Navbar & Vibrant Character Frame
 
-![NEXUS hero section with the character mascot logo in the navbar and REDEFINE headline](docs/screenshots/hero.png)
+![NEXUS hero section with the character mascot logo, neon character trailer frame, REDEFINE headline, and Watch Trailer button](docs/screenshots/hero.png)
 
-*The NEXUS landing experience with the character mascot logo, custom typography, hero trailer switcher, and Cinema Mode.*
+*Trailer 04 in full color: the NEXUS character mascot logo, REDEFINE / GAMING headline, neon Watch Trailer CTA, and hero trailer switcher.*
 
 ### Game Vault — Full HD Discovery Grid
 
-![NEXUS Game Vault showing RAWG cards, genre filters, search, sorting, and HD artwork](docs/screenshots/game-vault.png)
+![NEXUS Game Vault showing the full top row of RAWG cards for Grand Theft Auto V, The Witcher 3, and Portal 2 with search, sort, and genre filters](docs/screenshots/game-vault.png)
 
-*RAWG-powered Full HD 16:9 game grid with debounced search, genre pills, sorting, and pagination.*
+*The complete top row of RAWG discovery cards — GTA V, The Witcher 3: Wild Hunt, and Portal 2 — with search, sorting, genre pills, and neon `#EDFF66` accents.*
 
 ### Game Dossier — Centered Theater Modal
 
-![NEXUS Game Dossier modal showing the HD screenshot gallery with previous and next arrow controls](docs/screenshots/game-modal.png)
+![NEXUS Game Dossier modal for Cyberpunk 2077 showing a neon character screenshot, gallery arrows, Metacritic badge, and metadata](docs/screenshots/game-modal.png)
 
-*The centered Game Dossier modal with screenshot gallery navigation, Metacritic score, and game metadata.*
+*Cyberpunk 2077 in the centered Game Dossier modal with gallery arrows (`‹` / `›`), neon screenshot artwork, Metacritic badge, release date, publishers, genres, and platforms.*
 
 ### NEXUS Vault — Personal Watchlist Drawer
 
-![NEXUS Vault slide-over drawer showing three saved games persisted in localStorage](docs/screenshots/vault-drawer.png)
+![NEXUS Vault slide-over drawer showing Red Dead Redemption 2, Portal 2, and Grand Theft Auto V saved over the Game Vault grid](docs/screenshots/vault-drawer.png)
 
-*The persistent NEXUS Vault slide-over drawer for saving and managing favourite titles.*
+*The NEXUS Vault drawer with three colorful saved titles — Red Dead Redemption 2, Portal 2, and Grand Theft Auto V — over the dimmed Game Vault grid.*
 
 ---
 
@@ -74,7 +74,7 @@
 ```text
 .
 ├── docs/
-│   └── screenshots/              # Live 1440x900 captures (hero, vault, modal, drawer)
+│   └── screenshots/              # Live Retina 2x captures (hero, vault, modal, drawer)
 ├── my-app/
 │   ├── api/
 │   │   └── igdb.js               # Vercel serverless IGDB proxy (/api/igdb)
